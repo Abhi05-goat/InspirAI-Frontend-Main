@@ -1,0 +1,80 @@
+.business-niches {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.business-niches h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e40af;
+}
+
+.niches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.niche-card {
+  background: white;
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+
+.niche-card:hover {
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+  transform: translateY(-4px);
+}
+
+.niche-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e40af;
+  margin: 0;
+}
+
+.niche-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.niche-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.niche-button:hover {
+  background: #1e40af;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  transform: translateY(-2px);
+}
+
+.niche-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .niches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .business-niches h2 {
+    font-size: 18px;
+  }
+}

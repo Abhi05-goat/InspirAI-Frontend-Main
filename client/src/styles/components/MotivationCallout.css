@@ -1,0 +1,47 @@
+.motivation-callout {
+  display: flex;
+  gap: 16px;
+  background: white;
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.motivation-callout:hover {
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+  border-color: #1e40af;
+}
+
+.motivation-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.motivation-content h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+.motivation-content p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .motivation-callout {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .motivation-icon {
+    font-size: 24px;
+  }
+
+  .motivation-content h2 {
+    font-size: 16px;
+  }
+}

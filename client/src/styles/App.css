@@ -1,0 +1,34 @@
+.app {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.loading,
+.error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.error {
+  color: #dc3545;
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 12px;
+    gap: 16px;
+  }
+}
